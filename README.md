@@ -83,6 +83,6 @@ This is an automated estimate, not a fatwa, and not financial advice.
 Quality scores, fair-value ranges and alerts when a verdict changes are in
 [Barakah Watch](https://barakahprofits.com/?utm_source=github&utm_medium=readme&utm_campaign=mcp).
 
-Financial data provided by [Twelve Data](https://twelvedata.com).
+Financial data from licensed market data providers.
 
 © Pancake Pixels Pty Ltd
